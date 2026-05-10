@@ -1,0 +1,14 @@
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\bin\Debug\net9.0\AnalizadorLexico.exe
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\bin\Debug\net9.0\AnalizadorLexico.deps.json
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\bin\Debug\net9.0\AnalizadorLexico.runtimeconfig.json
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\bin\Debug\net9.0\AnalizadorLexico.dll
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\bin\Debug\net9.0\AnalizadorLexico.pdb
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\AnalizadorLexico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\AnalizadorLexico.AssemblyInfoInputs.cache
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\AnalizadorLexico.AssemblyInfo.cs
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\AnalizadorLexico.csproj.CoreCompileInputs.cache
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\AnalizadorLexico.dll
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\refint\AnalizadorLexico.dll
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\AnalizadorLexico.pdb
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\AnalizadorLexico.genruntimeconfig.cache
+C:\Users\VELA\Desktop\SEMESTRE4\PROGRA3\AnalizadorLexico\AnalizadorLexico\AnalizadorLexico\obj\Debug\net9.0\ref\AnalizadorLexico.dll
